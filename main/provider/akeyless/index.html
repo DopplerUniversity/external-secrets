@@ -9,17 +9,17 @@
       
       
       
-        <link rel="prev" href="../ibm-secrets-manager/">
+        <link rel="prev" href="../1password-sdk/">
       
       
-        <link rel="next" href="../yandex-certificate-manager/">
+        <link rel="next" href="../aws-access/">
       
       
         
       
       
       <link rel="icon" href="../../pictures/eso-round-logo.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -314,7 +314,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../aws-secrets-manager/" class="md-tabs__link">
+        <a href="../1password-automation/" class="md-tabs__link">
           
   
   
@@ -2443,6 +2443,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -2579,6 +2583,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../guides/migration-3.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upgrade to 3.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../guides/v1beta1/" class="md-nav__link">
         
   
@@ -2643,6 +2675,34 @@
     
   
     Disable Cluster Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/preserve-crds-on-helm-uninstall/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preserving CRDs on Helm Uninstall
   
 
     
@@ -2921,14 +2981,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../aws-secrets-manager/" class="md-nav__link">
+      <a href="../1password-automation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AWS Secrets Manager
+    1Password Connect Server
   
 
     
@@ -2949,14 +3009,352 @@
   
   
     <li class="md-nav__item">
-      <a href="../aws-parameter-store/" class="md-nav__link">
+      <a href="../1password-sdk/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AWS Parameter Store
+    1Password SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Akeyless
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Akeyless
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#akeyless-secrets-management-platform" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Akeyless Secrets Management Platform
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Akeyless Secrets Management Platform">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#create-secret-store" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create Secret Store
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authentication-with-kubernetes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication with Kubernetes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication with Kubernetes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#create-the-akeyless-secret-store-provider-with-kubernetes-auth-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the Akeyless Secret Store Provider with Kubernetes Auth-Method
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authentication-with-oauth20jwt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication with OAuth2.0/JWT
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication with OAuth2.0/JWT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#akeyless-setup-for-serviceaccount-tokens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Akeyless setup for ServiceAccount tokens
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authentication-with-cloud-identity-or-api-access-key" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication with Cloud-Identity or Api-Access-Key
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication with Cloud-Identity or Api-Access-Key">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aws_iam-on-eks-with-iam-roles-for-service-accounts-irsa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        aws_iam on EKS with IAM Roles for Service Accounts (IRSA)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-an-akeyless-credentials-secret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating an Akeyless Credentials Secret
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#create-the-akeyless-secret-store-provider-with-the-credentials-secret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the Akeyless Secret Store Provider with the Credentials Secret
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#create-the-akeyless-secret-store-with-cas-for-tls-handshake" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the Akeyless Secret Store With CAs for TLS handshake
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supported-secret-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supported Secret Types
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-an-external-secret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating an external secret
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creating an external secret">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fetching-a-specific-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fetching a specific version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#extracting-a-property-from-a-json-secret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extracting a property from a JSON secret
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-datafrom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using DataFrom
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#finding-secrets-by-name-or-tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finding secrets by name or tag
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getting-the-kubernetes-secret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting the Kubernetes Secret
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pushing-a-secret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pushing a secret
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../aws-access/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AWS Access
   
 
     
@@ -3005,14 +3403,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../aws-access/" class="md-nav__link">
+      <a href="../aws-parameter-store/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AWS Access
+    AWS Parameter Store
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../aws-secrets-manager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AWS Secrets Manager
   
 
     
@@ -3201,6 +3627,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../cloak/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cloak End 2 End Encrypted Secrets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../cloudru/" class="md-nav__link">
         
   
@@ -3237,6 +3691,202 @@
     
   
     CyberArk Conjur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../delinea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Delinea
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devolutions-server/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Devolutions Server
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../doppler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Doppler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fake/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fake
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fortanix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fortanix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../github/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GitHub Actions and Dependabot Secrets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gitlab-variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GitLab Variables
   
 
     
@@ -3313,6 +3963,90 @@
   
   
     <li class="md-nav__item">
+      <a href="../ibm-secrets-manager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IBM Secrets Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../infisical/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infisical
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../keeper-security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keeper Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../kubernetes/" class="md-nav__link">
         
   
@@ -3369,313 +4103,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../ibm-secrets-manager/" class="md-nav__link">
+      <a href="../nebius-mysterybox/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    IBM Secrets Manager
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Akeyless
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Akeyless
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#akeyless-secrets-management-platform" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Akeyless Secrets Management Platform
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Akeyless Secrets Management Platform">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#create-secret-store" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Create Secret Store
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#authentication-with-kubernetes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Authentication with Kubernetes
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Authentication with Kubernetes">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#create-the-akeyless-secret-store-provider-with-kubernetes-auth-method" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Create the Akeyless Secret Store Provider with Kubernetes Auth-Method
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#authentication-with-cloud-identity-or-api-access-key" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Authentication with Cloud-Identity or Api-Access-Key
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Authentication with Cloud-Identity or Api-Access-Key">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#creating-an-akeyless-credentials-secret" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Creating an Akeyless Credentials Secret
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#create-the-akeyless-secret-store-provider-with-the-credentials-secret" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Create the Akeyless Secret Store Provider with the Credentials Secret
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#create-the-akeyless-secret-store-with-cas-for-tls-handshake" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Create the Akeyless Secret Store With CAs for TLS handshake
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#supported-secret-types" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Supported Secret Types
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#creating-an-external-secret" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Creating an external secret
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Creating an external secret">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#fetching-a-specific-version" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fetching a specific version
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#extracting-a-property-from-a-json-secret" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Extracting a property from a JSON secret
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#using-datafrom" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Using DataFrom
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#finding-secrets-by-name-or-tag" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Finding secrets by name or tag
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#getting-the-kubernetes-secret" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Getting the Kubernetes Secret
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#pushing-a-secret" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Pushing a secret
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../yandex-certificate-manager/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Yandex Certificate Manager
+    Nebius SecretStash
   
 
     
@@ -3696,14 +4131,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../yandex-lockbox/" class="md-nav__link">
+      <a href="../ngrok/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Yandex Lockbox
+    ngrok
   
 
     
@@ -3724,14 +4159,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../gitlab-variables/" class="md-nav__link">
+      <a href="../onboardbase/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    GitLab Variables
+    Onboardbase
   
 
     
@@ -3752,14 +4187,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../github/" class="md-nav__link">
+      <a href="../openbao/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    GitHub Actions and Dependabot Secrets
+    OpenBao
   
 
     
@@ -3836,314 +4271,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../1password-automation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    1Password Connect Server
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../1password-sdk/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    1Password SDK
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../webhook/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Webhook
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fake/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Fake
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../senhasegura-dsm/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    senhasegura DevOps Secrets Management (DSM)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../doppler/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Doppler
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../keeper-security/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Keeper Security
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../cloak/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cloak End 2 End Encrypted Secrets
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../scaleway/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scaleway
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../delinea/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Delinea
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../secretserver/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Secret Server
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../passbolt/" class="md-nav__link">
         
   
@@ -4152,62 +4279,6 @@
     
   
     Passbolt
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../pulumi/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Pulumi ESC
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../onboardbase/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Onboardbase
   
 
     
@@ -4256,62 +4327,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fortanix/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Fortanix
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../infisical/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Infisical
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../previder/" class="md-nav__link">
         
   
@@ -4340,14 +4355,98 @@
   
   
     <li class="md-nav__item">
-      <a href="../openbao/" class="md-nav__link">
+      <a href="../pulumi/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    OpenBao
+    Pulumi ESC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scaleway/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scaleway
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../secretserver/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Secret Server
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../senhasegura-dsm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    senhasegura DevOps Secrets Management (DSM)
   
 
     
@@ -4396,14 +4495,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../ngrok/" class="md-nav__link">
+      <a href="../webhook/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ngrok
+    Webhook
   
 
     
@@ -4424,14 +4523,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../devolutions-server/" class="md-nav__link">
+      <a href="../yandex-certificate-manager/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Devolutions Server
+    Yandex Certificate Manager
   
 
     
@@ -4452,14 +4551,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../nebius-mysterybox/" class="md-nav__link">
+      <a href="../yandex-lockbox/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Nebius MysteryBox
+    Yandex Lockbox
   
 
     
@@ -5286,6 +5385,34 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#authentication-with-oauth20jwt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication with OAuth2.0/JWT
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication with OAuth2.0/JWT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#akeyless-setup-for-serviceaccount-tokens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Akeyless setup for ServiceAccount tokens
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#authentication-with-cloud-identity-or-api-access-key" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5296,6 +5423,17 @@
   
     <nav class="md-nav" aria-label="Authentication with Cloud-Identity or Api-Access-Key">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aws_iam-on-eks-with-iam-roles-for-service-accounts-irsa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        aws_iam on EKS with IAM Roles for Service Accounts (IRSA)
+      
+    </span>
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#creating-an-akeyless-credentials-secret" class="md-nav__link">
@@ -5462,8 +5600,15 @@
 <p>SecretStore resource specifies how to access Akeyless. This resource is namespaced.</p>
 <p><strong>NOTE:</strong> Make sure the Akeyless provider is listed in the Kind=SecretStore.
 If you use a customer fragment, define the value of akeylessGWApiURL as the URL of your Akeyless Gateway in the following format: https://your.akeyless.gw:8080/v2.</p>
+<p>For non-global SaaS tenants, set <code>akeylessGWApiURL</code> (or the <code>AKEYLESS_URL</code> environment variable on the operator, matching the Akeyless CLI) to the tenant URL, for example <code>https://vault.eu.akeyless.io</code> or <code>https://api.eu.akeyless.io</code>. Vault/UAM hosts are mapped to the matching <code>api.*</code> endpoint so authentication and secret fetches use the same tenant.</p>
 <p>When using an Akeyless Gateway, you can set <code>ignoreCache: true</code> on the SecretStore to bypass the Gateway cache and fetch the latest secret value from Akeyless SaaS on every sync. This matches the <code>ignore_cache</code> option in the Akeyless Kubernetes Secrets Injector. Use this only when you need fresh values on each reconcile: it increases load on the Gateway and upstream Akeyless API compared to serving cached responses.</p>
-<p><strong>NOTE:</strong> <code>ignoreCache</code> affects Gateway-side caching only. ESO still reuses the provider client between reconciles when the SecretStore spec is unchanged.</p>
+<p><strong>NOTE:</strong> <code>ignoreCache</code> also disables ESO's in-process item-type cache (described below), so every sync looks up the item type. It does not disable token reuse. ESO still reuses the provider client between reconciles when the SecretStore spec is unchanged.</p>
+<p>ESO caches two things in memory for each provider client, which is created per SecretStore and namespace and replaced when the SecretStore spec changes:</p>
+<ul>
+<li><strong>Akeyless token:</strong> reused until the expiry returned by Akeyless authentication, minus 30 seconds. If no expiry is returned, the token is reused for about 4 minutes. If a request made with a cached token fails with HTTP 401 or 403, ESO discards the token and retries the request once with a fresh one.</li>
+<li><strong>Item type</strong> (static, dynamic, rotated or certificate): cached for 10 minutes, for up to 1024 items. If a read with a cached type fails, ESO looks up the item again in the same sync, so deleted items and items recreated as a different type are handled immediately.</li>
+</ul>
+<p>To set the operator-wide <code>AKEYLESS_URL</code> environment variable with the Helm chart, use <code>extraEnv</code>.</p>
 <p>Akeyless provides several Authentication Methods:</p>
 <h3 id="authentication-with-kubernetes">Authentication with Kubernetes</h3>
 <p>Options for obtaining Kubernetes credentials include:</p>
@@ -5503,6 +5648,75 @@ If you use a customer fragment, define the value of akeylessGWApiURL as the URL 
 <span class="w">            </span><span class="c1"># namespace: &quot;my-namespace&quot;  # required for ClusterSecretStore</span>
 </code></pre></div>
 <p><strong>NOTE:</strong> In case of a <code>ClusterSecretStore</code>, be sure to provide <code>namespace</code> for <code>serviceAccountRef</code> and <code>secretRef</code> according to the namespaces where the secrets reside.</p>
+<h3 id="authentication-with-oauth20jwt">Authentication with OAuth2.0/JWT</h3>
+<p>Use an <a href="https://docs.akeyless.io/docs/auth-with-oauth-jwt">Akeyless OAuth2.0/JWT</a> auth method. The provider calls Akeyless <code>Auth</code> with <code>access-type=jwt</code> and the bearer JWT.</p>
+<p>Preferred SecretStore shape is <code>authSecretRef.jwtAuth</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
+<span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
+<span class="nt">metadata</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-jwt-auth</span>
+<span class="w">  </span><span class="nt">namespace</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">app-test</span>
+<span class="nt">spec</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">provider</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">akeyless</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">akeylessGWApiURL</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://api.akeyless.io&quot;</span>
+<span class="w">      </span><span class="nt">authSecretRef</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">jwtAuth</span><span class="p">:</span>
+<span class="w">          </span><span class="nt">accessID</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;p-xxxxxx&quot;</span>
+<span class="w">          </span><span class="c1"># Option A: JWT stored in a Secret (IdP-issued access/ID token)</span>
+<span class="w">          </span><span class="nt">secretRef</span><span class="p">:</span>
+<span class="w">            </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-jwt</span>
+<span class="w">            </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">token</span>
+<span class="w">          </span><span class="c1"># Option B: mint a Kubernetes SA token via TokenRequest</span>
+<span class="w">          </span><span class="c1"># (requires create on serviceaccounts/token — Helm rbac.serviceAccountTokenCreate, default true)</span>
+<span class="w">          </span><span class="c1"># serviceAccountRef:</span>
+<span class="w">          </span><span class="c1">#   name: akeyless-jwt-sa</span>
+<span class="w">          </span><span class="c1">#   # required; must match the Akeyless auth method&#39;s --audience</span>
+<span class="w">          </span><span class="c1">#   audiences:</span>
+<span class="w">          </span><span class="c1">#     - &quot;akeyless.io&quot;</span>
+<span class="w">          </span><span class="c1"># expirationSeconds: 600</span>
+</code></pre></div>
+<p>JWT material:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">v1</span>
+<span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Secret</span>
+<span class="nt">metadata</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-jwt</span>
+<span class="w">  </span><span class="nt">namespace</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">app-test</span>
+<span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Opaque</span>
+<span class="nt">stringData</span><span class="p">:</span>
+<span class="w">  </span><span class="c1"># Bearer JWT issued by your IdP for the Akeyless OAuth2.0/JWT auth method</span>
+<span class="w">  </span><span class="nt">token</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;YOUR_JWT_HERE&quot;</span>
+</code></pre></div>
+<p><code>jwtAuth.serviceAccountRef</code> uses the TokenRequest API (<code>create</code> on <code>serviceaccounts/token</code>). The Helm chart grants this when <code>rbac.serviceAccountTokenCreate</code> is <code>true</code> (the default). <code>serviceAccountRef.audiences</code> is required and must match the audience configured on the Akeyless OAuth2.0/JWT auth method. This keeps the token from being scoped to the Kubernetes API server, so it cannot be replayed against the cluster API.</p>
+<p>When <code>jwtAuth</code> is set, it takes precedence: <code>authSecretRef.secretRef</code> and <code>authSecretRef.serviceAccountRef</code> are ignored, and ESO returns a warning if they are also set.</p>
+<h4 id="akeyless-setup-for-serviceaccount-tokens">Akeyless setup for ServiceAccount tokens</h4>
+<p>For <code>serviceAccountRef</code>, the Akeyless auth method must trust your cluster's ServiceAccount token issuer:</p>
+<ol>
+<li>
+<p>Export the cluster JWKS and note the issuer. Refresh the JWKS in Akeyless when the cluster signing keys rotate.</p>
+<div class="highlight"><pre><span></span><code>kubectl<span class="w"> </span>get<span class="w"> </span>--raw<span class="w"> </span>/openid/v1/jwks<span class="w"> </span>&gt;<span class="w"> </span>cluster-jwks.json
+kubectl<span class="w"> </span>get<span class="w"> </span>--raw<span class="w"> </span>/.well-known/openid-configuration<span class="w">  </span><span class="c1"># &quot;issuer&quot; field</span>
+</code></pre></div>
+</li>
+<li>
+<p>Create an OAuth2.0/JWT auth method that trusts that JWKS, with <code>sub</code> as the unique identifier and the same audience you set in <code>serviceAccountRef.audiences</code>:</p>
+<div class="highlight"><pre><span></span><code>akeyless<span class="w"> </span>auth-method<span class="w"> </span>create<span class="w"> </span>oauth2<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--name<span class="w"> </span>/k8s/cluster-oidc<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--jwks-json-file<span class="w"> </span>./cluster-jwks.json<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--issuer<span class="w"> </span>&lt;issuer-from-openid-configuration&gt;<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--unique-identifier<span class="w"> </span>sub<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--audience<span class="w"> </span>akeyless.io
+</code></pre></div>
+<p>If the cluster JWKS is publicly reachable, you can use <code>--jwks-uri</code> instead of <code>--jwks-json-file</code>.</p>
+</li>
+<li>
+<p>Scope access per ServiceAccount with role associations on the <code>sub</code> claim:</p>
+<div class="highlight"><pre><span></span><code>akeyless<span class="w"> </span>assoc-role-am<span class="w"> </span>--role-name<span class="w"> </span>&lt;role&gt;<span class="w"> </span>--am-name<span class="w"> </span>/k8s/cluster-oidc<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--sub-claims<span class="w"> </span><span class="nv">sub</span><span class="o">=</span>system:serviceaccount:&lt;namespace&gt;:&lt;serviceaccount&gt;
+</code></pre></div>
+</li>
+</ol>
+<p>Alternatively, store <code>accessType=jwt</code> and put the JWT in <code>accessTypeParam</code> via the generic credentials Secret below.</p>
 <h3 id="authentication-with-cloud-identity-or-api-access-key">Authentication with Cloud-Identity or Api-Access-Key</h3>
 <p>Akeyless providers require an access-id, access-type and access-type-param
 to set your SecretStore with an authentication method from Akeyless.</p>
@@ -5517,7 +5731,7 @@ to set your SecretStore with an authentication method from Akeyless.</p>
 <tbody>
 <tr>
 <td><code>aws_iam</code></td>
-<td>-</td>
+<td>- (optionally <code>serviceAccountRef</code>)</td>
 </tr>
 <tr>
 <td><code>gcp</code></td>
@@ -5539,9 +5753,13 @@ to set your SecretStore with an authentication method from Akeyless.</p>
 <td><code>k8s</code></td>
 <td>The k8s configuration name</td>
 </tr>
+<tr>
+<td><code>jwt</code></td>
+<td>The bearer JWT</td>
+</tr>
 </tbody>
 </table>
-<p>For <code>azure_ad</code> on AKS Workload Identity, set <code>authSecretRef.serviceAccountRef</code> to a ServiceAccount annotated with <code>azure.workload.identity/client-id</code> and <code>azure.workload.identity/tenant-id</code>. This field is only used when <code>accessType</code> is <code>azure_ad</code>; other access types ignore it.</p>
+<p>For <code>azure_ad</code> on AKS Workload Identity, set <code>authSecretRef.serviceAccountRef</code> to a ServiceAccount annotated with <code>azure.workload.identity/client-id</code> and <code>azure.workload.identity/tenant-id</code>. This field is only used when <code>accessType</code> is <code>azure_ad</code> or <code>aws_iam</code>; other access types ignore it.</p>
 <div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
@@ -5566,6 +5784,54 @@ to set your SecretStore with an authentication method from Akeyless.</p>
 <span class="w">          </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-wi-sa</span>
 </code></pre></div>
 <p>For <code>ClusterSecretStore</code>, set <code>serviceAccountRef.namespace</code> when the ServiceAccount is not in the same namespace as the consuming <code>ExternalSecret</code>; otherwise the ServiceAccount is resolved from that namespace. Sovereign Azure clouds (US Government, China) are supported when <code>AZURE_ENVIRONMENT</code> or <code>AZURE_CLOUD</code> is set accordingly, matching the non-WI <code>GetCloudId</code> path.</p>
+<h4 id="aws_iam-on-eks-with-iam-roles-for-service-accounts-irsa">aws_iam on EKS with IAM Roles for Service Accounts (IRSA)</h4>
+<p>By default, <code>aws_iam</code> authenticates with the AWS identity of the ESO controller pod, so every SecretStore appears in Akeyless as the same IAM role. To give each SecretStore its own identity, set <code>authSecretRef.serviceAccountRef</code> to a ServiceAccount annotated with <code>eks.amazonaws.com/role-arn</code>. ESO then:</p>
+<ol>
+<li>Requests a token for that ServiceAccount via the TokenRequest API, with audience <code>sts.amazonaws.com</code> (or the value of the <code>eks.amazonaws.com/audience</code> annotation).</li>
+<li>Calls <code>AssumeRoleWithWebIdentity</code> for the annotated role.</li>
+<li>Uses the resulting temporary credentials to authenticate to the Akeyless AWS IAM auth method.</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">v1</span>
+<span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ServiceAccount</span>
+<span class="nt">metadata</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-irsa-sa</span>
+<span class="w">  </span><span class="nt">namespace</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">app-test</span>
+<span class="w">  </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">eks.amazonaws.com/role-arn</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">arn:aws:iam::123456789012:role/akeyless-app-test</span>
+<span class="nn">---</span>
+<span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
+<span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
+<span class="nt">metadata</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-aws-iam-irsa</span>
+<span class="w">  </span><span class="nt">namespace</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">app-test</span>
+<span class="nt">spec</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">provider</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">akeyless</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">akeylessGWApiURL</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://api.akeyless.io&quot;</span>
+<span class="w">      </span><span class="nt">authSecretRef</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">secretRef</span><span class="p">:</span>
+<span class="w">          </span><span class="nt">accessID</span><span class="p">:</span>
+<span class="w">            </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-secret-creds</span>
+<span class="w">            </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">accessId</span>
+<span class="w">          </span><span class="nt">accessType</span><span class="p">:</span><span class="w"> </span><span class="c1"># aws_iam</span>
+<span class="w">            </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-secret-creds</span>
+<span class="w">            </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">accessType</span>
+<span class="w">        </span><span class="nt">serviceAccountRef</span><span class="p">:</span>
+<span class="w">          </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">akeyless-irsa-sa</span>
+</code></pre></div>
+<p>Requirements:</p>
+<ul>
+<li>The IAM role's trust policy must allow <code>sts:AssumeRoleWithWebIdentity</code> from the cluster's OIDC provider for the subject <code>system:serviceaccount:&lt;namespace&gt;:&lt;serviceaccount&gt;</code>.</li>
+<li>The Akeyless AWS IAM auth method referenced by <code>accessID</code> must be bound to that role (for example with <code>bound-role-name</code> or <code>bound-arn</code>).</li>
+<li>The ESO controller needs <code>get</code> on <code>serviceaccounts</code> (to read the role annotation) and <code>create</code> on <code>serviceaccounts/token</code>. The Helm chart grants both by default (<code>create</code> is controlled by <code>rbac.serviceAccountTokenCreate: true</code>); a custom role must grant both.</li>
+<li>STS is called in the controller's <code>AWS_REGION</code>. If it is not set, ESO uses the default region of the role's partition: <code>us-east-1</code> for <code>aws</code>, <code>us-gov-west-1</code> for <code>aws-us-gov</code> and <code>cn-north-1</code> for <code>aws-cn</code>. For any other partition, set <code>AWS_REGION</code> on the ESO controller.</li>
+</ul>
+<p>The STS session name is <code>eso-akeyless-&lt;namespace&gt;-&lt;serviceaccount&gt;</code>. Names longer than the STS limit of 64 characters are shortened and end in a hash of the namespace and ServiceAccount. Shorter names are not hashed, so different namespace and ServiceAccount pairs can produce the same session name (for example <code>a-b</code>/<code>c</code> and <code>a</code>/<code>b-c</code>). Use the role ARN together with the session name to attribute events when ServiceAccounts share a role.</p>
+<div class="admonition note">
+<p class="admonition-title">Upgrading</p>
+<p>Before this release, <code>serviceAccountRef</code> was ignored for <code>aws_iam</code>. A store that already sets <code>serviceAccountRef</code> together with <code>accessType: aws_iam</code> will now authenticate as that ServiceAccount's IAM role instead of the controller's. Remove <code>serviceAccountRef</code> from such stores before upgrading if you want to keep the controller identity.</p>
+</div>
+<p>A <code>SecretStore</code> can only reference a ServiceAccount in its own namespace. For a <code>ClusterSecretStore</code>, set <code>serviceAccountRef.namespace</code>; otherwise the ServiceAccount is resolved from the namespace of the consuming <code>ExternalSecret</code>. If <code>serviceAccountRef</code> is not set, the controller pod identity is used as before. EKS Pod Identity associations are not used on this path because they are not exposed through the ServiceAccount.</p>
 <p>For more information see <a href="https://docs.akeyless.io/docs/access-and-authentication-methods">Akeyless Authentication Methods</a></p>
 <h4 id="creating-an-akeyless-credentials-secret">Creating an Akeyless Credentials Secret</h4>
 <p>Create a secret containing your credentials using the following example as a guide:</p>
@@ -5839,10 +6105,10 @@ For a list of trademarks of The Linux Foundation, please see our <a href="https:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.expand"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.expand"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
